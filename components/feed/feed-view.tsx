@@ -21,12 +21,12 @@ interface FeedItem {
 }
 
 const pillarColors = {
-  energy: "from-orange-400/80 to-orange-500/80",
-  financial: "from-green-400/80 to-green-500/80",
-  emotions: "from-blue-400/80 to-blue-500/80",
-  physical: "from-red-400/80 to-red-500/80",
-  mental: "from-purple-400/80 to-purple-500/80",
-  spiritual: "from-yellow-400/80 to-yellow-500/80",
+  energy: "from-pink-400/80 to-fuchsia-500/80",
+  financial: "from-violet-400/80 to-purple-500/80",
+  emotions: "from-fuchsia-400/80 to-pink-500/80",
+  physical: "from-rose-400/80 to-pink-500/80",
+  mental: "from-purple-400/80 to-violet-500/80",
+  spiritual: "from-pink-300/80 to-purple-400/80",
 }
 
 const pillarNames = {
@@ -153,12 +153,12 @@ export function FeedView() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="relative w-10 h-10">
-                <div className="absolute inset-0 bg-gradient-to-br from-orange-500 to-yellow-500 rounded-full opacity-20 blur-lg" />
-                <div className="relative w-10 h-10 bg-gradient-to-br from-orange-500 to-yellow-500 rounded-full flex items-center justify-center">
+                <div className="absolute inset-0 bg-gradient-to-br from-pink-500 to-purple-500 rounded-full opacity-20 blur-lg" />
+                <div className="relative w-10 h-10 bg-gradient-to-br from-pink-500 to-purple-500 rounded-full flex items-center justify-center">
                   <div className="w-5 h-5 border-3 border-white rounded-full" />
                 </div>
               </div>
-              <h1 className="text-2xl font-bold bg-gradient-to-r from-orange-400 to-yellow-400 bg-clip-text text-transparent">
+              <h1 className="text-2xl font-bold bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">
                 impwr
               </h1>
             </div>
@@ -189,7 +189,7 @@ export function FeedView() {
                 className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all ${
                   activeFilter === filter
                     ? filter === "all"
-                      ? "bg-gradient-to-r from-orange-400/20 to-yellow-400/20 text-orange-300 border border-orange-400/30"
+                      ? "bg-gradient-to-r from-pink-400/20 to-purple-400/20 text-pink-300 border border-pink-400/30"
                       : `bg-gradient-to-r ${pillarColors[filter as keyof typeof pillarColors]} text-white`
                     : "bg-white/5 text-white/60 hover:bg-white/10 hover:text-white/80"
                 }`}
@@ -267,7 +267,7 @@ export function FeedView() {
                 <button onClick={() => toggleSave(item.id)} className="group">
                   <Bookmark
                     className={`w-6 h-6 transition-all ${
-                      item.isSaved ? "fill-yellow-500 text-yellow-500" : "text-white/60 group-hover:text-yellow-500"
+                      item.isSaved ? "fill-purple-400 text-purple-400" : "text-white/60 group-hover:text-purple-400"
                     }`}
                   />
                 </button>
@@ -285,7 +285,7 @@ export function FeedView() {
               <Button
                 variant="ghost"
                 size="lg"
-                className="flex flex-col items-center gap-1 text-orange-400 hover:text-orange-300 hover:bg-white/5"
+                className="flex flex-col items-center gap-1 text-pink-400 hover:text-pink-300 hover:bg-white/5"
               >
                 <Sparkles className="w-6 h-6" />
                 <span className="text-xs">Feed</span>
